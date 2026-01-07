@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 1 - النسخة الجديدة</title>
+    <style>
+        /* =====================
+        1️⃣ رابط تخطي إلى المحتوى الرئيسي
+        ===================== */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: yellow;
+            color: black;
+            padding: 8px;
+            z-index: 100;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* =====================
+        2️⃣ تصميم عناصر li
+        ===================== */
+        li {
+            list-style: none; /* إزالة النقاط */
+            padding: 5px;     /* إضافة مسافة داخلية */
+        }
+
+        /* =====================
+        3️⃣ تصميم روابط التنقل
+        ===================== */
+        nav a {
+            display: inline-block; /* كتلة ضمنية */
+            width: 80%;            /* عرض ~80٪ */
+            text-align: center;
+            margin: 5px 0;
+            text-decoration: none;
+            background-color: lightblue;
+            padding: 8px;
+            color: black;
+        }
+
+        /* =====================
+        4️⃣ تصميم الصور في التنقل فقط
+        ===================== */
+        nav img {
+            width: 10%;
+        }
+
+        /* =====================
+        5️⃣ تصميم فئة الشبكة Grid
+        ===================== */
+        .grid {
+            display: grid;
+            grid-template-columns: 40% 40%;
+            gap: 20px; /* مسافة بين الأعمدة والصفوف */
+            justify-content: center; 
+            align-items: start;
+        }
+
+        /* صور داخل الشبكة */
+        .grid img {
+            width: 100%;
+        }
+
+        /* =====================
+        6️⃣ تصميم فئة Flex
+        ===================== */
+        .flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px; /* مسافة بين العناصر */
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- رابط التخطي -->
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- التنقل -->
+    <nav>
+        <a href="#section1">الرئيسية</a>
+        <a href="#section2">من نحن</a>
+        <a href="#section3">اتصل بنا</a>
+        <img src="logo.png" alt="شعار الموقع">
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="main-content">
+        <h1>مرحبًا بك في موقعي</h1>
+
+        <!-- شبكة الصور -->
+        <div class="grid">
+            <img src="pic1.jpg" alt="صورة 1">
+            <img src="pic2.jpg" alt="صورة 2">
+        </div>
+
+        <!-- فليكس العناصر -->
+        <div class="flex">
+            <div style="background-color: lightcoral; padding:20px;">عنصر 1</div>
+            <div style="background-color: lightgreen; padding:20px;">عنصر 2</div>
+            <div style="background-color: lightblue; padding:20px;">عنصر 3</div>
+        </div>
+
+        <!-- قائمة كمثال -->
+        <ul>
+            <li>عنصر قائمة 1</li>
+            <li>عنصر قائمة 2</li>
+            <li>عنصر قائمة 3</li>
+        </ul>
+    </main>
+
+</body>
+</html>
